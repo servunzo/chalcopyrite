@@ -1,0 +1,3 @@
+# Changelog — Chalcopyrite
+
+## [Unreleased]
